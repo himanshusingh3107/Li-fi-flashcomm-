@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FlashComm</string>
+    <string name="title_subtitle">Li-Fi Optical Transmitter</string>
+    <string name="label_message">MESSAGE TO TRANSMIT</string>
+    <string name="hint_message">Enter message (e.g. HELLO WORLD)...</string>
+    <string name="default_message">HELLO WORLD</string>
+    <string name="label_speed">TRANSMISSION SPEED</string>
+    <string name="btn_send">SEND VIA FLASH</string>
+    <string name="btn_stop">STOP TRANSMISSION</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_transmitting">Transmitting...</string>
+    <string name="status_sent">Sent!</string>
+    <string name="label_live_preview">LIVE BIT STREAM PREVIEW</string>
+</resources>
